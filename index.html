@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="مدونة عربية للمقالات والقصص والأفكار.">
+  <meta name="theme-color" content="#102a43">
+  <title>مدونتي | مقالات وأفكار</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="الصفحة الرئيسية"><span class="brand-mark">م</span><span>مدونتي</span></a>
+      <nav aria-label="القائمة الرئيسية"><a class="active" href="./">الرئيسية</a><a href="#about">عن المدونة</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">مساحة للكلمة والمعرفة</p>
+        <h1>أفكار تستحق<br><span>أن تُقرأ.</span></h1>
+        <p class="hero-copy">مقالات وقصص ومواضيع مختارة، مكتوبة للقارئ العربي.</p>
+        <a class="hero-link" href="#articles">اكتشف المقالات <span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">م</div>
+    </section>
+    <section class="container articles-section" id="articles">
+      <div class="section-heading">
+        <div><p class="eyebrow">المحتوى</p><h2>أحدث المقالات</h2></div>
+        <label class="search-box"><span class="sr-only">ابحث في المقالات</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="ابحث عن مقال..."></label>
+      </div>
+      <div id="filters" class="filters" aria-label="تصنيفات المقالات"></div>
+      <div id="articles-grid" class="articles-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>لا توجد مقالات مطابقة. جرّب كلمة بحث أخرى.</p>
+    </section>
+    <section class="about-section" id="about"><div class="container about-inner"><p class="eyebrow">عن المدونة</p><h2>مكان بسيط للأفكار الجيدة.</h2><p>هذه مدونة مستقلة؛ لا تحتاج إلى حساب أو لوحة تحكم. تُضاف المقالات مباشرةً إلى ملفات الموقع.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> مدونتي</span><span>صُنع بعناية للقارئ العربي</span></div></footer>
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
